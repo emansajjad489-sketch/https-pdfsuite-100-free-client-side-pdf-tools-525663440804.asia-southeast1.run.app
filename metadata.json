@@ -1,0 +1,10 @@
+{
+  "name": "PDFSuite - 100% Free Client-Side PDF Tools",
+  "description": "Premium, privacy-first PDF conversion and editing platform. Merge, split, compress, watermark, protect, unlock, and convert files client-side. No signup required, 100% secure.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
